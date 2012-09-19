@@ -142,4 +142,9 @@ ARROCAM
 INRIA
 * Pas grand chose à dire
 * Idem Sébastien sur les modules senseurs et actuateurs
-* Problème sur un manque d'information sur le déploiement afin de voir
+* Problème sur un manque d'information sur le déploiement afin de voir (première étape définir les interfaces des composants externes)
+* Amaury va faire les composants externes (On parle en fait de la notion de wrapper et donc dans robotML possibilité de décrire la notion de wrapper)
+
+Report du travail ALF pour la semaine prochaine
+Proposition 
+* 
