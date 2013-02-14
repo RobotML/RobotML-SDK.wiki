@@ -1,3 +1,3 @@
 Welcome to the RobotML-platform wiki!
 
-[Summary of the Status of the development](https://github.com/RobotML/RobotML-platform/wiki/Summary-of-the-Status-of-the-development)
+* In order to be part of the Papyrus platform, the RobotML generators would have to follow the following coding standards: http://wiki.eclipse.org/Papyrus/Code_Standards
