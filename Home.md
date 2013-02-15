@@ -5,5 +5,5 @@ Welcome to the RobotML-platform wiki!
 Checkout the junit test plug-in from the papyrus svn reposiotry. This plugin is located in: 
 http://dev.eclipse.org/svnroot/modeling/org.eclipse.mdt.papyrus/branches/0.9.X/tests/junit/plugins/developer/org.eclipse.papyrus.bundles.tests. 
 This plug-in has to be put in the same workspace than your development plug-ins.
-Then you have to run the junit test using the appropriate eclipse menu (Run as > Junit plug-in test)
+To run the junit test, use the appropriate eclipse menu (Run as > Junit plug-in test)
 
