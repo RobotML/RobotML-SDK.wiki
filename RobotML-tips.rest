@@ -1,0 +1,13 @@
+RobotML tips
+************
+
+Acceleo EMTL files not found in execution
+-----------------------------------------
+
+When you import your project source code in your workspace, you should to copy the source code in the workspace.
+Then when you launch the execution, Acceleo can generate the EMTL files.
+
+Link dataflow and operation's parameter
+---------------------------------------
+
+In fact, dataflow can be linked to operation's parameter only for the state action. For the transition guard and the transition effect, the operation's parameter should have the same name of the dataflow.
