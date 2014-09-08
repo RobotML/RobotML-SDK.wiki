@@ -1,0 +1,4 @@
+In the home source of the generated package : 
+- vle-1.1 -P generated configure build to configure, build, and install the package.
+- vle-1.1 -P generated config.vpz to execute vle
+- vle-1.1 -P generated clean clean to clean the build
