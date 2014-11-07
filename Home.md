@@ -1,8 +1,9 @@
 # Welcome to the RobotML-platform wiki!
 
 This wiki allows exchange of information concerning the parts of the development that are not part of the eclipse repository. The different sections hereafter are
-#. providing information on the methodology to follow if you wnat to make your contribution part of the eclipse extra feature of papyrus
-#. providing a (old) mail (in French sorry for the English readers) that explains the methodology above on the RT-MAPS specific example.
+* providing information on the methodology to follow if you wnat to make your contribution part of the eclipse extra feature of papyrus
+* providing information on the eclipse repository
+* providing a (old) mail (in French sorry for the English readers) that explains the methodology above on the RT-MAPS specific example.
 
 ## Transfer to last version of the platform
 
