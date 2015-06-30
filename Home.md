@@ -1,19 +1,15 @@
-# Welcome to the RobotML-platform wiki!
+# Welcome to the RobotML-SDK Wiki
 
-This wiki allows exchange of information concerning the parts of the development that are not part of the eclipse repository. The different sections hereafter are
-* providing information on the methodology to follow if you wnat to make your contribution part of the eclipse extra feature of papyrus
-* providing information on the eclipse repository
-* providing a (old) mail (in French sorry for the English readers) that explains the methodology above on the RT-MAPS specific example.
+All information concerning the development of the part not already taken into account into the **eclipse** repository is provided here.
 
-## Transfer to last version of the platform
+## [[Information concerning the generator development framework|DevelopmentFramework]]
 
+## How-to concerning what is to be done before transferring the development to the *eclipse* repository
 * In order to be part of the Papyrus platform, the RobotML generators would have to follow the following coding standards: http://wiki.eclipse.org/Papyrus/Code_Standards
 * To check automatically that your plug-ins respect the papyrus code standards:
 Checkout the junit test plug-in from the papyrus svn reposiotry. This plugin is located in: 
 http://dev.eclipse.org/svnroot/modeling/org.eclipse.mdt.papyrus/branches/0.9.X/tests/junit/plugins/developer/org.eclipse.papyrus.bundles.tests. This plug-in has to be put in the same workspace than your development plug-ins.<br/>To run the junit test, use the appropriate eclipse menu (Run as > Junit plug-in test)
-
-## Information provided in last Nicolas Dulac mail (french one)
-
+* Information provided in last Nicolas Dulac mail (french one)
 De : proteus-wp2-general-bounces@dassault3.ddo.net [proteus-wp2-general-bounces@dassault3.ddo.net] de la part de Nicolas DU LAC [nicolas.dulac@intempora.com]
 Envoyé : jeudi 25 juillet 2013 19:02
 À : proteus-wp2-general@dassault3.ddo.net
